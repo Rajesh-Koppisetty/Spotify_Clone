@@ -1,0 +1,280 @@
+{
+  
+  "trendingSongs": [
+    {
+      "id": 1,
+      "title": "jailer",
+      "artist": "Rajini",
+      "image": "/src/assets/section1/jailor.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "language": "Malayalam"
+    },
+    {
+      "id": 2,
+      "title": "Andhra King",
+      "artist": "Ram",
+      "image": "/src/assets/section1/andhra.avif",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+      "language": "English"
+    },
+    {
+      "id": 3,
+      "title": "Salaar",
+      "artist": "Prabash",
+      "image": "/src/assets/section1/Salaar.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+      "language": "Hindi"
+    },
+
+
+    {
+      "id": 4,
+      "title": "Butta Bomma",
+      "artist": "Armaan Malik",
+      "image": "/src/assets/section1/img4.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 5,
+      "title": "Samajavaragamana",
+      "artist": "Sid Sriram",
+     "image": "/src/assets/section1/img5.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 6,
+      "title": "Inkem Inkem Inkem Kaavaale",
+      "artist": "Sid Sriram",
+      "image": "/src/assets/section1/img6.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 7,
+      "title": "Kalaavathi",
+      "artist": "Sid Sriram",
+      "image": "/src/assets/section1/img7.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 8,
+      "title": "Oo Antava Oo Oo Antava",
+      "artist": "Indravathi Chauhan",
+      "image": "/src/assets/section1/img8.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 9,
+      "title": "Srivalli",
+      "artist": "Sid Sriram",
+      "image": "/src/assets/section1/img9.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+      "language": "Telugu"
+    },
+    {
+      "id": 10,
+      "title": "Na Roja Nuvve",
+      "artist": "Hesham Abdul Wahab",
+      "image": "/src/assets/section1/img10.jpg",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+      "language": "Telugu"
+    }
+  ],
+  "artists": [
+    {
+      "id": 1,
+      "name": "Anirudh Ravichander",
+      "image": "/src/assets/section2/img1.jpg",
+      "type": "Artist",
+      "songs": [
+        "Why This Kolaveri Di",
+        "Arabic Kuthu",
+        "Hukum",
+        "Badass"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sid Sriram",
+      "image": "/src/assets/section2/img2.jpg",
+      "type": "Artist",
+      "songs": [
+        "Srivalli",
+        "Samajavaragamana",
+        "Inkem Inkem Inkem Kaavaale",
+        "Kalaavathi"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Devi Sri Prasad",
+      "image": "/src/assets/section2/img3.jpg",
+      "songs": [
+        "Oo Antava Oo Oo Antava",
+        "Ringa Ringa",
+        "Dakko Dakko Meka",
+        "Saami Saami"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Thaman S",
+      "image": "/src/assets/section2/img4.jpg",
+      "type": "Artist",
+      "songs": [
+        "Butta Bomma",
+        "Ramuloo Ramulaa",
+        "Sarkaru Vaari Paata",
+        "Dum Masala"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Hesham Abdul Wahab",
+      "image": "/src/assets/section2/img5.jpg",
+      "songs": [
+        "Na Roja Nuvve",
+        "Aradhya",
+        "Yuvathaku Palikina",
+        "Oh Sita Hey Rama"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Gopi Sundar",
+      "image": "/src/assets/section2/img6.jpg",
+      "type": "Artist",
+      "songs": [
+        "Vachadayyo Saami",
+        "Jal Jal Jalma",
+        "Nee Kallu Chudani",
+        "Yuvathaku Palikina"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kaala Bhairava",
+      "image": "/src/assets/section2/img7.jpg",
+      "type": "Artist",
+      "songs": [
+        "Dandaalayyaa",
+        "Komuram Bheemudo",
+        "Jal Devara",
+        "Siva Siva Shankara"
+      ]
+
+    }
+  ],
+  
+ 
+  "albums": [
+    {
+      "id": 1,
+      "title": "Aashiqui 2",
+      "image": "https://picsum.photos/seed/aashiqui2/300/300",
+      "artist": "Mithoon, Ankit Tiwari",
+      "tracks": [
+        { "id": 1, "name": "Tum Hi Ho", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" },
+        { "id": 2, "name": "Sunn Raha Hai", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" },
+        { "id": 3, "name": "Chahun Main Ya Naa", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" },
+        { "id": 4, "name": "Hum Mar Jayenge", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" },
+        { "id": 5, "name": "Bhula Dena", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Yeh Jawaani Hai Deewani",
+      "image": "https://picsum.photos/seed/yjhd/300/300",
+      "artist": "Pritam",
+      "tracks": [
+        { "id": 1, "name": "Badtameez Dil", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3" },
+        { "id": 2, "name": "Balam Pichkari", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3" },
+        { "id": 3, "name": "Kabira", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" },
+        { "id": 4, "name": "Ilahi", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" },
+        { "id": 5, "name": "Subhanallah", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Sanam Teri Kasam",
+      "image": "https://picsum.photos/seed/sanamteri/300/300",
+      "artist": "Himesh Reshammiya",
+      "tracks": [
+        { "id": 1, "name": "Sanam Teri Kasam", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3" },
+        { "id": 2, "name": "Bewajah", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3" },
+        { "id": 3, "name": "Tera Chehra", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3" },
+        { "id": 4, "name": "Haal E Dil", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3" },
+        { "id": 5, "name": "Ek Number", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Finding Her",
+      "image": "https://picsum.photos/seed/findingher/300/300",
+      "artist": "Kushagra, Bharath",
+      "tracks": [
+        { "id": 1, "name": "Finding Her Theme", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3" },
+        { "id": 2, "name": "Lost Memories", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3" },
+        { "id": 3, "name": "Moments", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-18.mp3" },
+        { "id": 4, "name": "Hope", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-19.mp3" },
+        { "id": 5, "name": "Closure", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-20.mp3" }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Young G.O.A.T",
+      "image": "https://picsum.photos/seed/goat/300/300",
+      "artist": "Cheema Y, Gur Sidhu",
+      "tracks": [
+        { "id": 1, "name": "GOAT Intro", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-21.mp3" },
+        { "id": 2, "name": "Rise Up", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-22.mp3" },
+        { "id": 3, "name": "Legacy", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-23.mp3" },
+        { "id": 4, "name": "Hustle Mode", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-24.mp3" },
+        { "id": 5, "name": "Outro", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-25.mp3" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Raanjhan (From Do Patti)",
+      "image": "https://picsum.photos/seed/raanjhan/300/300",
+      "artist": "Sachet-Parampara",
+      "tracks": [
+        { "id": 1, "name": "Raanjhan", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-26.mp3" },
+        { "id": 2, "name": "Reprise", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-27.mp3" },
+        { "id": 3, "name": "Instrumental", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-28.mp3" },
+        { "id": 4, "name": "Love Theme", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-29.mp3" },
+        { "id": 5, "name": "Sad Theme", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-30.mp3" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Ultimate Love Songs",
+      "image": "https://picsum.photos/seed/arijit/300/300",
+      "artist": "Arijit Singh",
+      "tracks": [
+        { "id": 1, "name": "Kesariya", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-31.mp3" },
+        { "id": 2, "name": "Shayad", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-32.mp3" },
+        { "id": 3, "name": "Agar Tum Saath Ho", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-33.mp3" },
+        { "id": 4, "name": "Raabta", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-34.mp3" },
+        { "id": 5, "name": "Channa Mereya", "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-35.mp3" }
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
